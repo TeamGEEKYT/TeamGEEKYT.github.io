@@ -236,9 +236,13 @@ img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
     <p class="tagline">I guess?</p>
     <button id="darkmode" type="button">Dark Mode</button>
     <button onclick="window.open('https:/\/youtube.com/@tgygofficial')">YouTube</button>
+
+    <h2>NEW YEAR COUNTDOWN</h2>
+    <p>New year is coming soon. In less than a week already. Take a look at <a href="newyear/">The New-Year Countdown!</a></p>
   </header>
 
   <nav class="chips" aria-label="Sections">
+    <a href="#events">In-event Projects</a>
     <a href="#exclusivepj">Exclusive Projects</a>
     <a href="#webpj">Apps &amp; Websites</a>
     <a href="#gamespj">Games</a>
@@ -248,16 +252,34 @@ img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
   </nav>
 
   <main class="wrap" style="gap:40px">
+    <section id="events">
+      <h2>In-event Projects <span class="count">0</span></h2>
+      <ul class="links">
+        <!--<li>
+          <a class="row" href="googletrash/index.html">
+            <span class="name">
+              Google Trash
+              <small>Christmas Event: Unlock an unique Christmas theme</small>
+            </span>
+            <span class="tag beta">BETA</span>
+            <span class="tag new">Until 25th December 2026</span>
+            <span class="arrow">→</span>
+          </a>
+        </li>-->
+      </ul>
+    </section>
+
     <section id="exclusivepj">
-      <h2>Exclusives <span class="count">0</span></h2>
+      <h2>Exclusives Projects <span class="count">0</span></h2>
       <ul class="links">
         
       </ul>
     </section>
 
     <section id="webpj">
-      <h2>Apps &amp; Websites <span class="count">3</span></h2>
+      <h2>Apps &amp; Websites <span class="count">4</span></h2>
       <ul class="links">
+        <li><a class="row" href="newyear/"><span class="name">New Year</span><span class="tag new">NEW</span><span class="arrow">→</span></a></li>
         <li><a class="row" href="darkness/"><span class="name">darkness</span><span class="arrow">→</span></a></li>
         <li><a class="row" href="googletrash/index.html"><span class="name">Google Trash</span><span class="tag beta">BETA</span><span class="arrow">→</span></a></li>
         <li><a class="row" href="geekyhouse/index.html"><span class="name">GeekyHouse</span><span class="arrow">→</span></a></li>
@@ -343,7 +365,6 @@ img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
   });
   updateTheme();
 
-  /* Unreleased projects. href is only wired up on the local dev hosts. */
   var WIP = [
     ["I WANT ADS!", "iwantads/"],
     ["GeekyClicker", "games/geekyclicker/"],
@@ -354,7 +375,6 @@ img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
     ["DELTARUNE: Random Events Mod"],
     ["Devtoolers", "devtoolers/"],
     ["GeekyHouse (Revamp)"],
-    ["Five Nights At Leboeuf 2"],
     ["Fishyform: Encore"],
     ["Hello, Text", "hellotext/"],
     ["GIFs, yet GIFs", "gifsyetgifs/"],
@@ -369,7 +389,10 @@ img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
     ["PenguinMod Extension: I WANT ADS! API", "pm-extensions/"],
     ["PenguinMod Extension: GeekyCount API", "pm-extensions/"],
     ["Geekyseeds", "geekyseeds/"],
-    ["Geekyreader", "geekyreader/"]
+    ["Geekyreader", "geekyreader/"],
+    ["THE CONSOLE", "games/the-console/"],
+    ["Everything Offline", "everything-offline/"],
+    ["Five Nights At Leboeuf 2: An Alternative Game Plan"]
   ];
   var devHosts = ["127.0.0.1:8000", "192.168.1.180:8000"];
   var isDev = devHosts.indexOf(window.location.host) !== -1;
